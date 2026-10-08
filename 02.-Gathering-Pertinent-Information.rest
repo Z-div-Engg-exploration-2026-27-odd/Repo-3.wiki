@@ -25,4 +25,11 @@
 
 <img width="735" height="383" alt="Screenshot 2026-10-08 201449" src="https://github.com/user-attachments/assets/65e67323-0fdb-48f3-8f3f-c65fc088ede2" />
 
-
+| Pertinent Information / Observation from Survey | Requirement |
+|---|---|
+| The machine is intended for use in banks and similar service areas. | It should be simple and easy to use. |
+| The machine needs to be moved when required. | It should be portable and easy to carry. |
+| The machine will contain mechanical and electronic parts. | Materials should be easily available and suitable for construction. |
+| The machine will provide paper tokens to users. | It should have a proper paper/token storage arrangement. |
+| The user should know when the token is ready. | A simple indication system should be provided. |
+| The machine will be made as a student prototype. | The construction should be simple and economical. |
