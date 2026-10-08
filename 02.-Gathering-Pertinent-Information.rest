@@ -18,3 +18,11 @@
 │ The machine will be made as a student prototype.             │ The construction should be simple and        │
 │                                                              │ economical.                                  │
 └──────────────────────────────────────────────────────────────┴──────────────────────────────────────────────┘
+
+
+
+
+
+<img width="735" height="383" alt="Screenshot 2026-10-08 201449" src="https://github.com/user-attachments/assets/65e67323-0fdb-48f3-8f3f-c65fc088ede2" />
+
+
